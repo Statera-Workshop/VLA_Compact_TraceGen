@@ -1,0 +1,17 @@
+{
+ "name": "rob4_tracegen",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.5053,
+ "chance": 0.8008,
+ "first10_loss": 0.9587,
+ "last10_loss": 0.31597,
+ "gpu_h": 0.067,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 15:26",
+ "notes": "TraceGen (Lee et al. 2025): a flow-matching world model predicts the traces of a grid of scene points instead of pixels, actions follow the traces. Workshop: 64 points at 4 future times, 2D without depth, a learned action model instead of inverse kinematics; open loop, normalised actions; with the images of other frames 0.9691 (information); 13.3 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
